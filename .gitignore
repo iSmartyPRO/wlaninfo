@@ -1,0 +1,25 @@
+# Build
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Publish
+publish/
+
+# Visual Studio
+.vs/
+*.rsuser
+
+# Rider
+.idea/
+
+# User-specific
+*.nupkg
+*.snupkg
